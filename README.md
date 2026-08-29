@@ -1,5 +1,5 @@
 # Gomoku-VCT-Search
-A Gomoku AI engine implemented in C++.
+A Gomoku VCT AI engine implemented in C++.
 ## Architecture
 - Search Framework: Negamax with Alpha‑Beta Pruning
 - Evaluation: Three‑state evaluation: Win / Unknown / Lose
